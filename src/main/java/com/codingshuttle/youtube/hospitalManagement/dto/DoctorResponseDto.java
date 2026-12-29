@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @NoArgsConstructor
 public class DoctorResponseDto {
-    private Long id;
+    private Long userId;
     private String name;
     private String specialization;
     private String email;
